@@ -1,0 +1,24 @@
+# Created with komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: danielmiessler.Fabric
+PackageVersion: 1.4.607
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: fabric.exe
+Commands:
+- fabric
+ReleaseDate: 2026-12-14
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/danielmiessler/Fabric/releases/download/v1.4.607/fabric_Windows_i386.zip
+  InstallerSha256: D280D007DDF0A2F0C3C9F9C7AF66F8FE6F6AFAFF9C8B46FB485BD4057DBBE29F
+- Architecture: x64
+  InstallerUrl: https://github.com/danielmiessler/Fabric/releases/download/v1.4.607/fabric_Windows_x86_64.zip
+  InstallerSha256: 687E8937D459BF727C717830EBB5856F338A48EC55683C056738E74B90A07DE1
+- Architecture: arm64
+  InstallerUrl: https://github.com/danielmiessler/Fabric/releases/download/v1.4.607/fabric_Windows_arm64.zip
+  InstallerSha256: D1159DF317760A7BFEA3268E651A86775932786760FDF8132ED882D5C721542D
+ManifestType: installer
+ManifestVersion: 1.28.0
